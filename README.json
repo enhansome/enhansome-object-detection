@@ -501,7 +501,7 @@
                 "open_issues": 2006,
                 "owner": "apache",
                 "repo": "mxnet",
-                "stars": 20787,
+                "stars": 20786,
                 "topics": [
                   "mxnet"
                 ]
@@ -603,7 +603,7 @@
                 "open_issues": 2020,
                 "owner": "matterport",
                 "repo": "Mask_RCNN",
-                "stars": 25579,
+                "stars": 25578,
                 "topics": [
                   "instance-segmentation",
                   "keras",
@@ -870,7 +870,7 @@
                 "open_issues": 1977,
                 "owner": "pjreddie",
                 "repo": "darknet",
-                "stars": 26524,
+                "stars": 26523,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -1250,7 +1250,7 @@
                 "open_issues": 126,
                 "owner": "allanzelener",
                 "repo": "YAD2K",
-                "stars": 2726,
+                "stars": 2725,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -1325,7 +1325,7 @@
                 "open_issues": 14,
                 "owner": "philipperemy",
                 "repo": "yolo-9000",
-                "stars": 1195,
+                "stars": 1196,
                 "topics": [
                   "darknet",
                   "deep-learning",
@@ -1598,7 +1598,7 @@
                 "open_issues": 1977,
                 "owner": "pjreddie",
                 "repo": "darknet",
-                "stars": 26524,
+                "stars": 26523,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -1619,7 +1619,7 @@
                 "open_issues": 1,
                 "owner": "ultralytics",
                 "repo": "yolov3",
-                "stars": 10650,
+                "stars": 10648,
                 "topics": [
                   "computer-vision",
                   "coreml",
@@ -1673,10 +1673,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2023-03-12T02:57:19Z",
-                "open_issues": 518,
+                "open_issues": 517,
                 "owner": "qqwweee",
                 "repo": "keras-yolo3",
-                "stars": 7110,
+                "stars": 7109,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -1750,7 +1750,7 @@
                 "open_issues": 236,
                 "owner": "experiencor",
                 "repo": "keras-yolo3",
-                "stars": 1608,
+                "stars": 1609,
                 "topics": [
                   "deep-learning",
                   "object-detection",
@@ -2176,7 +2176,7 @@
                 "open_issues": 54,
                 "owner": "Robert-JunWang",
                 "repo": "Pelee",
-                "stars": 884,
+                "stars": 883,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -2197,7 +2197,7 @@
                 "open_issues": 54,
                 "owner": "Robert-JunWang",
                 "repo": "Pelee",
-                "stars": 884,
+                "stars": 883,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -2793,7 +2793,7 @@
                 "open_issues": 75,
                 "owner": "autowarefoundation",
                 "repo": "autoware",
-                "stars": 12284,
+                "stars": 12287,
                 "topics": [
                   "autonomous-driving",
                   "autonomous-vehicles",
@@ -3083,7 +3083,7 @@
                 "open_issues": 115,
                 "owner": "mahyarnajibi",
                 "repo": "SNIPER",
-                "stars": 2691,
+                "stars": 2690,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -3112,7 +3112,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-10-27T09:21:49Z",
-            "open_issues": 600,
+            "open_issues": 599,
             "owner": "facebookresearch",
             "repo": "detectron2",
             "stars": 35014,
@@ -3136,7 +3136,7 @@
             "open_issues": 1967,
             "owner": "open-mmlab",
             "repo": "mmdetection",
-            "stars": 33058,
+            "stars": 33056,
             "topics": [
               "cascade-rcnn",
               "convnext",
@@ -3209,7 +3209,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:25:22.942Z",
+    "last_updated": "2026-11-29T07:56:44.774Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Object Detection based on handong1587 github: https://handong1587.github.io/deep_learning/2015/10/09/object-detection.html",

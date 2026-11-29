@@ -173,7 +173,7 @@ Based on handong1587's github: <https://handong1587.github.io/deep_learning/2015
 ## Mask R-CNN
 
 * github(Caffe2): <https://github.com/facebookresearch/Detectron> ⚠️ Archived
-* github(Keras): <https://github.com/matterport/Mask_RCNN> ⭐ 25,579 | 🐛 2,020 | 🌐 Python | 📅 2024-06-07
+* github(Keras): <https://github.com/matterport/Mask_RCNN> ⭐ 25,578 | 🐛 2,020 | 🌐 Python | 📅 2024-06-07
 * github(MXNet): <https://github.com/TuSimple/mx-maskrcnn> ⭐ 1,752 | 🐛 54 | 🌐 Python | 📅 2018-02-28
 * github(Pytorch): <https://github.com/wannabeOG/Mask-RCNN> ⭐ 989 | 🐛 17 | 🌐 Python | 📅 2019-11-05
 * github(Chainer): <https://github.com/DeNA/Chainer_Mask_R-CNN> ⚠️ Archived
@@ -250,7 +250,7 @@ Based on handong1587's github: <https://handong1587.github.io/deep_learning/2015
 
 [![img](https://camo.githubusercontent.com/e69d4118b20a42de4e23b9549f9a6ec6dbbb0814/687474703a2f2f706a7265646469652e636f6d2f6d656469612f66696c65732f6461726b6e65742d626c61636b2d736d616c6c2e706e67)](https://camo.githubusercontent.com/e69d4118b20a42de4e23b9549f9a6ec6dbbb0814/687474703a2f2f706a7265646469652e636f6d2f6d656469612f66696c65732f6461726b6e65742d626c61636b2d736d616c6c2e706e67)
 
-* github: <https://github.com/pjreddie/darknet> ⭐ 26,524 | 🐛 1,977 | 🌐 C | 📅 2024-05-03
+* github: <https://github.com/pjreddie/darknet> ⭐ 26,523 | 🐛 1,977 | 🌐 C | 📅 2024-05-03
 * github: <https://github.com/gliese581gg/YOLO_tensorflow> ⭐ 1,707 | 🐛 38 | 🌐 Python | 📅 2019-01-05
 * github: <https://github.com/nilboy/tensorflow-yolo> ⭐ 768 | 🐛 45 | 🌐 Python | 📅 2018-10-22
 * github: <https://github.com/xingwangsfu/caffe-yolo> ⭐ 513 | 🐛 33 | 🌐 Python | 📅 2017-01-05
@@ -299,10 +299,10 @@ Based on handong1587's github: <https://handong1587.github.io/deep_learning/2015
 **YOLO9000: Better, Faster, Stronger**
 
 * github(Windows): <https://github.com/AlexeyAB/darknet> ⭐ 22,143 | 🐛 5,449 | 🌐 C | 📅 2025-12-15
-* github(Keras): <https://github.com/allanzelener/YAD2K> ⭐ 2,726 | 🐛 126 | 🌐 Python | 📅 2020-12-16
+* github(Keras): <https://github.com/allanzelener/YAD2K> ⭐ 2,725 | 🐛 126 | 🌐 Python | 📅 2020-12-16
 * github(Keras): <https://github.com/experiencor/keras-yolo2> ⭐ 1,730 | 🐛 199 | 🌐 Jupyter Notebook | 📅 2023-03-24
 * github(PyTorch): <https://github.com/longcw/yolo2-pytorch> ⭐ 1,561 | 🐛 87 | 🌐 Python | 📅 2021-09-29
-* github: <https://github.com/philipperemy/yolo-9000> ⭐ 1,195 | 🐛 14 | 📅 2021-03-24
+* github: <https://github.com/philipperemy/yolo-9000> ⭐ 1,196 | 🐛 14 | 📅 2021-03-24
 * github(Tensorflow): <https://github.com/hizhangp/yolo_tensorflow> ⭐ 806 | 🐛 54 | 🌐 Python | 📅 2019-05-22
 * github(Chainer): <https://github.com/leetenki/YOLOv2> ⭐ 338 | 🐛 19 | 🌐 Python | 📅 2022-09-26
 * github: <https://github.com/choasUp/caffe-yolo9000> ⭐ 166 | 🐛 6 | 🌐 C++ | 📅 2018-07-02
@@ -355,13 +355,13 @@ Based on handong1587's github: <https://handong1587.github.io/deep_learning/2015
 
 **YOLOv3: An Incremental Improvement**
 
-* github(Official):<https://github.com/pjreddie/darknet> ⭐ 26,524 | 🐛 1,977 | 🌐 C | 📅 2024-05-03
-* github:<https://github.com/ultralytics/yolov3> ⭐ 10,650 | 🐛 1 | 🌐 Python | 📅 2026-11-07
+* github(Official):<https://github.com/pjreddie/darknet> ⭐ 26,523 | 🐛 1,977 | 🌐 C | 📅 2024-05-03
+* github:<https://github.com/ultralytics/yolov3> ⭐ 10,648 | 🐛 1 | 🌐 Python | 📅 2026-11-07
 * github:<https://github.com/eriklindernoren/PyTorch-YOLOv3> ⭐ 7,436 | 🐛 113 | 🌐 Python | 📅 2026-10-27
-* github:<https://github.com/qqwweee/keras-yolo3> ⭐ 7,110 | 🐛 518 | 🌐 Python | 📅 2023-03-12
+* github:<https://github.com/qqwweee/keras-yolo3> ⭐ 7,109 | 🐛 517 | 🌐 Python | 📅 2023-03-12
 * github:<https://github.com/ayooshkathuria/pytorch-yolo-v3> ⭐ 3,314 | 🐛 112 | 🌐 Python | 📅 2024-01-16
 * github:<https://github.com/ayooshkathuria/YOLO_v3_tutorial_from_scratch> ⭐ 2,313 | 🐛 53 | 🌐 Python | 📅 2019-11-17
-* github:<https://github.com/experiencor/keras-yolo3> ⭐ 1,608 | 🐛 236 | 🌐 Python | 📅 2023-09-05
+* github:<https://github.com/experiencor/keras-yolo3> ⭐ 1,609 | 🐛 236 | 🌐 Python | 📅 2023-09-05
 * github:<https://github.com/mystic123/tensorflow-yolo-v3> ⭐ 878 | 🐛 66 | 🌐 Python | 📅 2023-05-15
 * github:<https://github.com/BobLiu20/YOLOv3_PyTorch> ⚠️ Archived
 * github:<https://github.com/DeNA/PyTorch_YOLOv3> ⚠️ Archived
@@ -460,9 +460,9 @@ Based on handong1587's github: <https://handong1587.github.io/deep_learning/2015
 
 **Pelee: A Real-Time Object Detection System on Mobile Devices**
 
-<https://github.com/Robert-JunWang/Pelee> ⭐ 884 | 🐛 54 | 🌐 Jupyter Notebook | 📅 2019-01-04
+<https://github.com/Robert-JunWang/Pelee> ⭐ 883 | 🐛 54 | 🌐 Jupyter Notebook | 📅 2019-01-04
 
-* github: <https://github.com/Robert-JunWang/Pelee> ⭐ 884 | 🐛 54 | 🌐 Jupyter Notebook | 📅 2019-01-04
+* github: <https://github.com/Robert-JunWang/Pelee> ⭐ 883 | 🐛 54 | 🌐 Jupyter Notebook | 📅 2019-01-04
 
 * intro: (ICLR 2018 workshop track)
 
@@ -848,7 +848,7 @@ Based on handong1587's github: <https://handong1587.github.io/deep_learning/2015
 
 **LMNet: Real-time Multiclass Object Detection on CPU using 3D LiDARs**
 
-* github: <https://github.com/CPFL/Autoware/tree/feature/cnn_lidar_detection> ⭐ 12,284 | 🐛 75 | 🌐 Dockerfile | 📅 2026-11-27
+* github: <https://github.com/CPFL/Autoware/tree/feature/cnn_lidar_detection> ⭐ 12,287 | 🐛 75 | 🌐 Dockerfile | 📅 2026-11-27
 * arxiv: <https://arxiv.org/abs/1805.04902>
 
 ## ZSD（Zero-Shot Object Detection）
@@ -1093,7 +1093,7 @@ RepMet: Representative-based metric learning for classification and one-shot obj
 
 **SNIPER: Efficient Multi-Scale Training**
 
-* github:<https://github.com/mahyarnajibi/SNIPER> ⭐ 2,691 | 🐛 115 | 🌐 Python | 📅 2021-08-22
+* github:<https://github.com/mahyarnajibi/SNIPER> ⭐ 2,690 | 🐛 115 | 🌐 Python | 📅 2021-08-22
 * arxiv:<https://arxiv.org/abs/1805.09300>
 
 **Soft Sampling for Robust Object Detection**
@@ -1116,11 +1116,11 @@ RepMet: Representative-based metric learning for classification and one-shot obj
 
 # Detection Toolbox
 
-* [Detectron2](https://github.com/facebookresearch/detectron2) ⭐ 35,014 | 🐛 600 | 🌐 Python | 📅 2026-10-27: Detectron2 is FAIR's next-generation research platform for object detection and segmentation.
-* [mmdetection(SenseTime\&CUHK)](https://github.com/open-mmlab/mmdetection) ⭐ 33,058 | 🐛 1,967 | 🌐 Python | 📅 2024-08-21: mmdetection is an open source object detection toolbox based on PyTorch. It is a part of the open-mmlab project developed by [Multimedia Laboratory, CUHK](http://mmlab.ie.cuhk.edu.hk/).
+* [Detectron2](https://github.com/facebookresearch/detectron2) ⭐ 35,014 | 🐛 599 | 🌐 Python | 📅 2026-10-27: Detectron2 is FAIR's next-generation research platform for object detection and segmentation.
+* [mmdetection(SenseTime\&CUHK)](https://github.com/open-mmlab/mmdetection) ⭐ 33,056 | 🐛 1,967 | 🌐 Python | 📅 2024-08-21: mmdetection is an open source object detection toolbox based on PyTorch. It is a part of the open-mmlab project developed by [Multimedia Laboratory, CUHK](http://mmlab.ie.cuhk.edu.hk/).
 * [Detectron(FAIR)](https://github.com/facebookresearch/Detectron) ⚠️ Archived: Detectron is Facebook AI Research's software system that implements state-of-the-art object detection algorithms, including [Mask R-CNN](https://arxiv.org/abs/1703.06870). It is written in Python and powered by the [Caffe2](https://github.com/caffe2/caffe2) ⚠️ Archived deep learning framework.
 * [maskrcnn-benchmark(FAIR)](https://github.com/facebookresearch/maskrcnn-benchmark) ⚠️ Archived: Fast, modular reference implementation of Instance Segmentation and Object Detection algorithms in PyTorch.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
