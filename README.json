@@ -501,7 +501,7 @@
                 "open_issues": 2006,
                 "owner": "apache",
                 "repo": "mxnet",
-                "stars": 20786,
+                "stars": 20787,
                 "topics": [
                   "mxnet"
                 ]
@@ -582,7 +582,7 @@
                 "open_issues": 331,
                 "owner": "facebookresearch",
                 "repo": "Detectron",
-                "stars": 26330,
+                "stars": 26326,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -870,7 +870,7 @@
                 "open_issues": 1977,
                 "owner": "pjreddie",
                 "repo": "darknet",
-                "stars": 26521,
+                "stars": 26522,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -1598,7 +1598,7 @@
                 "open_issues": 1977,
                 "owner": "pjreddie",
                 "repo": "darknet",
-                "stars": 26521,
+                "stars": 26522,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:12:41.483Z"
@@ -1615,11 +1615,11 @@
                 "id": 146165888,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T13:52:11Z",
+                "last_commit": "2026-12-02T10:35:41Z",
                 "open_issues": 1,
                 "owner": "ultralytics",
                 "repo": "yolov3",
-                "stars": 10651,
+                "stars": 10654,
                 "topics": [
                   "computer-vision",
                   "coreml",
@@ -2789,11 +2789,11 @@
                 "id": 41331761,
                 "language": "Dockerfile",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T13:07:11Z",
-                "open_issues": 73,
+                "last_commit": "2026-12-02T20:31:04Z",
+                "open_issues": 79,
                 "owner": "autowarefoundation",
                 "repo": "autoware",
-                "stars": 12296,
+                "stars": 12295,
                 "topics": [
                   "autonomous-driving",
                   "autonomous-vehicles",
@@ -3038,7 +3038,7 @@
                 "open_issues": 25,
                 "owner": "vacancy",
                 "repo": "PreciseRoIPooling",
-                "stars": 781,
+                "stars": 782,
                 "topics": [
                   "computer-vision",
                   "object-detection"
@@ -3112,10 +3112,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-10-27T09:21:49Z",
-            "open_issues": 600,
+            "open_issues": 599,
             "owner": "facebookresearch",
             "repo": "detectron2",
-            "stars": 35015,
+            "stars": 35016,
             "topics": []
           },
           "first_seen": "2026-08-28T12:12:41.483Z"
@@ -3136,7 +3136,7 @@
             "open_issues": 1967,
             "owner": "open-mmlab",
             "repo": "mmdetection",
-            "stars": 33063,
+            "stars": 33062,
             "topics": [
               "cascade-rcnn",
               "convnext",
@@ -3178,7 +3178,7 @@
             "open_issues": 331,
             "owner": "facebookresearch",
             "repo": "Detectron",
-            "stars": 26330,
+            "stars": 26326,
             "topics": []
           },
           "first_seen": "2026-08-28T12:12:41.483Z"
@@ -3209,7 +3209,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T16:37:33.804Z",
+    "last_updated": "2026-12-02T22:01:24.306Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Object Detection based on handong1587 github: https://handong1587.github.io/deep_learning/2015/10/09/object-detection.html",
